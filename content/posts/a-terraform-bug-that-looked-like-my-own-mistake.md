@@ -1,7 +1,7 @@
 ---
 title: A Terraform Bug That Looked Like My Own Mistake
 date: '2026-12-04T09:05:43.416301+05:30'
-draft: true
+draft: false
 description: Why a dynamic block inside an Azure Container Registry network_rule_set
   failed with "There is no variable named var", and how a for expression in attribute
   syntax fixed the firewall so it covers every authorized IP.
@@ -43,7 +43,7 @@ That's valid, and it worked for my setup, where the list has one entry. It also 
 - Only the first entry gets a rule. Add a second IP to `authorized_ip_range` and Key Vault and storage allow it, but ACR doesn't, and Terraform has no reason to warn you.
 - It always appends `/32`. If someone puts a CIDR range in the list, the result is `x.x.x.x/24/32`, which isn't a valid range.
 
-So I opened an issue to make the ACR rule cover every entry and normalise the mask, and handed it to the Claude agent workflow I run on that repo.
+So I opened [an issue](https://github.com/chinmaymjog/azure-wordpress-aks-infra/issues/9) to make the ACR rule cover every entry and normalise the mask, and handed it to the Claude agent workflow I run on that repo.
 
 ## The obvious fix, and the error
 
@@ -102,7 +102,7 @@ network_rule_set = [{
 That gives the result the static block should have had from the start:
 
 - One `ip_rule` per `authorized_ip_range` entry, the same coverage Key Vault and storage already had.
-- Bare IPs get `/32` appended. Entries that already have a mask are used as they are, so there's no more `/32/32`.
+- Bare IPs get `/32` appended. Entries that already have a mask are used as they are, so there's no more `/24/32`.
 
 `terraform fmt` and `terraform validate` pass for the hub, aks and database stacks. Changing from block syntax to attribute syntax shouldn't replace the registry, because with one bare IP the rendered rule is the same `x.x.x.x/32`, but that's still something to confirm in a `terraform plan` before applying.
 
@@ -116,4 +116,4 @@ When an error says something that can't be true, like a module variable that cle
 
 The original bug taught me something too. A firewall that silently ignores everything after the first list entry looks fine in a single-IP setup and in every plan. You only notice when someone adds a second address and one service lets them in while another doesn't. When I see `[0]` on a variable that's meant to hold several values, I now give it a second look in review.
 
-The fix is on `main` in [azure-wordpress-aks-infra](https://github.com/chinmaymjog/azure-wordpress-aks-infra).
+The fix is on `main` in [azure-wordpress-aks-infra](https://github.com/chinmaymjog/azure-wordpress-aks-infra), in [pull request #32](https://github.com/chinmaymjog/azure-wordpress-aks-infra/pull/32).

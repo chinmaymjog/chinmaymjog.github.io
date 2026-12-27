@@ -1,7 +1,7 @@
 ---
-title: When DNS Resolves But Nothing Can Connect
-date: '2026-12-01T13:35:01.866205+05:30'
-draft: true
+title: 'Azure Private DNS Resolves but Nothing Connects: Check VNet Peering'
+date: '2026-12-27T11:43:20+05:30'
+draft: false
 description: How a Hub-Spoke AKS platform on Azure had working private DNS for MySQL
   but no network path to it, and why VNet peering, not DNS, was the missing piece.
 tags:

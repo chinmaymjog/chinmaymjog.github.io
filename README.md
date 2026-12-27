@@ -9,13 +9,22 @@ Live at [chinmaymjog.github.io](https://chinmaymjog.github.io/).
 
 ## Local development
 
+You need Git and [Hugo](https://gohugo.io/installation/), the **extended**
+edition. The deploy workflow uses version 0.160.0 (`HUGO_VERSION` in
+[`deploy.yml`](.github/workflows/deploy.yml)). Distribution packages are often
+older; take the binary from the
+[Hugo releases](https://github.com/gohugoio/hugo/releases/tag/v0.160.0).
+
 ```bash
-git clone --recurse-submodules git@github.com:chinmaymjog/chinmaymjog.github.io.git
+git clone --recurse-submodules https://github.com/chinmaymjog/chinmaymjog.github.io.git
 cd chinmaymjog.github.io
 hugo server -D
 ```
 
 `-D` includes drafts. Open http://localhost:1313/.
+
+If you cloned without `--recurse-submodules` and the theme is missing, run
+`git submodule update --init`.
 
 ## Writing a post
 

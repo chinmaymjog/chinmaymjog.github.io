@@ -1,7 +1,7 @@
 ---
-title: 'Branch Protection Doesn''t Follow You: A CI Bug Across 3 Repos'
-date: '2026-12-16T03:31:06.540959+00:00'
-draft: true
+title: 'GitHub Actions Not Running on a New Branch? Check the Branch Filters'
+date: '2026-12-27T11:43:27+05:30'
+draft: false
 description: Three of my Azure repos had an advanced branch whose CI never ran on
   push, because the workflows were still filtered to main. How it hid, how I fixed
   it, and what I check now when I branch.
@@ -64,6 +64,6 @@ Branching copies files. It doesn't copy anything that is tied to a branch name f
 3. Look for external trust tied to the ref, like OIDC federated credentials.
 4. Confirm that checks actually appear on the next push, rather than assuming a green PR means everything ran.
 
-The title of this post comes from a general property of GitHub. Repository settings such as branch protection rules and required checks are keyed to a branch name or pattern, so they live in the repo's settings and not in the branch. A new branch is only covered if a rule happens to match it. I haven't audited those settings as part of this fix, so check yours separately.
+There's a related property of GitHub to watch for. Repository settings such as branch protection rules and required checks are keyed to a branch name or pattern, so they live in the repo's settings and not in the branch. A new branch is only covered if a rule happens to match it. I haven't audited those settings as part of this fix, so check yours separately.
 
 What I took from this is that a branch has to be made operational, not just created. The code is the easy part to copy. The triggers, the names and the trust relationships around it need to be checked by hand.

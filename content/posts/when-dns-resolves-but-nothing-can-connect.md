@@ -11,6 +11,10 @@ tags:
 - networking
 - terraform
 canonicalURL: ''
+cover:
+  image: "/images/when-dns-resolves-but-nothing-can-connect/cover.png"
+  alt: "Cover: Azure Private DNS Resolves but Nothing Connects: Check VNet Peering"
+  relative: false
 ---
 
 There's a kind of networking bug that hides well because half of it works. The name resolves. The private DNS zone has the right record. The IP that comes back is the right private address. And still, nothing can connect, because there's no route to that address.

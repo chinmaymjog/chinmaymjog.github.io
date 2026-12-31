@@ -13,3 +13,10 @@ Personal technical blog (Kubernetes, Terraform, Azure, platform engineering). Hu
 - Verify the site builds: `hugo --gc --minify --destination /tmp/public` (exit code 0, no new warnings).
 - Keep changes minimal and scoped to the issue; one issue per PR.
 - Open a PR against `main` that references the issue (`Fixes #N`). Never push to `main` directly.
+
+## Cover images
+Every post gets its own cover (1200x630) at `static/images/<slug>/cover.png`, referenced by `cover:` in the front matter.
+- Read the whole post first. Draw one scene or metaphor taken from its content, with its own palette; don't reuse a template layout.
+- Pair it with a short hook (2-3 lines), not the full title. Keep text on the left, art on the right.
+- Any technical detail shown must come from the post. No third-party logos or characters.
+- Add the scene to `scripts/covers/generate.js`, run `node scripts/covers/generate.js <slug>`, and look at the PNG before committing.

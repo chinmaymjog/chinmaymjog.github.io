@@ -12,6 +12,10 @@ tags:
 - python
 - platform-engineering
 canonicalURL: ''
+cover:
+  image: "/images/auditing-azure-rbac-shouldn-t-be-this-hard/cover.png"
+  alt: "Cover: Auditing Azure RBAC Shouldn't Be This Hard"
+  relative: false
 ---
 
 If you've ever had to review role-based access control across several Azure subscriptions, you know how it goes. You click through the Portal, open resource after resource, and try to piece together who has access to what.

@@ -11,6 +11,10 @@ tags:
 - devops
 - platform-engineering
 canonicalURL: ''
+cover:
+  image: "/images/building-a-production-grade-cloud-sandbox-on-your-laptop/cover.png"
+  alt: "Cover: Building a Production-Grade Cloud Sandbox on Your Laptop"
+  relative: false
 ---
 
 ![CloudOps-Sandbox hero image](/images/building-a-production-grade-cloud-sandbox-on-your-laptop/cloudops-sandbox-hero.png)

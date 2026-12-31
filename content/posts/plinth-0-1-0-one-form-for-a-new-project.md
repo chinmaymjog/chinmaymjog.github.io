@@ -11,6 +11,10 @@ tags:
 - kubernetes
 - open-source
 canonicalURL: ''
+cover:
+  image: "/images/plinth-0-1-0-one-form-for-a-new-project/cover.png"
+  alt: "Cover: Plinth 0.1.0: One Form for a New Project"
+  relative: false
 ---
 
 Starting a new project often means a handful of tickets: a Git repository, somewhere to push container images, a Kubernetes

@@ -12,8 +12,8 @@ tags:
 - hosting
 canonicalURL: ''
 cover:
-  image: "/images/building-a-shared-hosting-platform-on-azure/hero.jpg"
-  alt: "A cPanel-style shared hosting control panel"
+  image: "/images/building-a-shared-hosting-platform-on-azure/cover.png"
+  alt: "Cover: Building a Shared Hosting Platform on Azure"
   relative: false
 ---
 

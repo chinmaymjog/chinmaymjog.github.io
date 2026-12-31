@@ -1,7 +1,7 @@
 ---
 title: 'sievehook: Stop Secrets Before They Reach a Commit'
 date: '2026-12-31T15:00:00+05:30'
-draft: true
+draft: false
 description: I have released sievehook, a small open-source tool that installs once
   per machine and scans what you have staged for secrets before git commits it.
 tags:

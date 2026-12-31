@@ -136,6 +136,19 @@ const covers = {
         + rot(35, 1120, 405, circ(1120, 390, 26, 'none', 'stroke="#ffb703" stroke-width="11"') + rect(1114, 415, 12, 85, '#ffb703') + rect(1126, 470, 22, 11, '#ffb703') + rect(1126, 489, 16, 11, '#ffb703'))
         + [[1070, 525, 11], [1062, 560, 8], [1058, 590, 6]].map(([x, y, r]) => circ(x, y, r, '#ef4444')).join(''); },
   },
+  // sievehook: a sieve on a hook lets clean code through and holds back the keys
+  'sievehook': {
+    bg: ['#061a17', '#0f3d36'], accent: '#a3e635', tag: 'SIEVEHOOK', head: ['Secrets stay', 'in the sieve.'],
+    art: () => { const key = (x, y, a) => rot(a, x, y, circ(x, y, 19, 'none', 'stroke="#facc15" stroke-width="10"') + rect(x + 18, y - 5, 62, 10, '#facc15') + rect(x + 56, y, 8, 22, '#facc15') + rect(x + 70, y, 8, 16, '#facc15'));
+      const file = (x, y, a, t) => rot(a, x + 55, y + 18, rect(x, y, 115, 36, '#e2e8f0', 5) + text(x + 57, y + 24, t, '#0f172a', 15, mid + ' ' + mono));
+      return line('M900 0V70q0 36 34 36t34-36', '#94a3b8', 13) + line('M934 106L690 250M934 106L1150 250', '#94a3b8', 3)
+        + file(730, 130, -14, 'main.go') + file(1030, 110, 12, 'README.md')
+        + poly('M690 250Q920 500 1150 250z', '#0b2b26') + many(11, i => line(`M${730 + i * 38} 252L${800 + i * 24} 362`, '#5eead4', 2, 'opacity=".55"')) + line('M715 280h410M752 318h336M805 352h230', '#5eead4', 2, 'opacity=".55"')
+        + key(770, 262, -12) + key(905, 310, 18) + key(1010, 260, -30) + rect(672, 238, 496, 18, '#cbd5e1', 9)
+        + file(800, 400, 8, 'app.yaml') + file(930, 445, -10, 'main.go')
+        + line('M640 560H1180', '#a3e635', 7) + [700, 840, 980].map(x => circ(x, 560, 17, '#a3e635')).join('') + circ(1120, 560, 17, '#061a17', 'stroke="#a3e635" stroke-width="6"')
+        + text(1120, 608, 'git commit', '#a3e635', 19, mid + ' ' + mono); },
+  },
 };
 
 (async () => {

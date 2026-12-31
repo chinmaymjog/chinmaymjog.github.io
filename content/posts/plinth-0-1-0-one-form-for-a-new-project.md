@@ -1,7 +1,7 @@
 ---
 title: 'Plinth 0.1.0: One Form for a New Project'
-date: '2026-12-31T14:37:58+05:30'
-draft: true
+date: '2026-12-31T14:47:24+05:30'
+draft: false
 description: A new project often means a handful of tickets. Plinth, an open-source
   tool I have just released, turns them into one form. What it does, and what it
   does not do yet.

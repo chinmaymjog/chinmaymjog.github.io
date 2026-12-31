@@ -1,7 +1,7 @@
 ---
 title: Consolidating 5 Repos Into 2 (And Finding a Real Secret Leak Along the Way)
-date: '2026-12-10T03:31:29.259387+00:00'
-draft: true
+date: '2026-12-31T14:51:45+05:30'
+draft: false
 description: How I merged five small repos into two for my WordPress-on-AKS platform,
   why one component's history got squashed instead of migrated, and what a secret
   scan taught me about the process.

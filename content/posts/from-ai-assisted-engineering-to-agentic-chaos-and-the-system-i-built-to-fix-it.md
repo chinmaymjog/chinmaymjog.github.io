@@ -1,8 +1,8 @@
 ---
 title: From AI-Assisted Engineering to Agentic Chaos, and the System I Built to Fix
   It
-date: '2026-11-23T08:44:20.116682+05:30'
-draft: true
+date: '2026-12-31T14:51:45+05:30'
+draft: false
 description: Agentic IDEs made me faster and worse at engineering. The fix was a stable
   process in version-controlled markdown, now a template repo, not another tool.
 tags:

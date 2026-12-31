@@ -11,6 +11,10 @@ tags:
 - azure
 - devops
 canonicalURL: ''
+cover:
+  image: "/images/branch-protection-doesn-t-follow-you-a-ci-bug-across-3-repos/cover.png"
+  alt: "Cover: GitHub Actions Not Running on a New Branch? Check the Branch Filters"
+  relative: false
 ---
 
 A green checkmark only tells you that the checks which ran passed. It says nothing about the checks that never ran. I found this out when I noticed that three of my repos had a branch where pushes had never triggered CI, and nothing had ever told me.

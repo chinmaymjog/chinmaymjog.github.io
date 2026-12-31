@@ -11,6 +11,10 @@ tags:
 - devops
 - workflow
 canonicalURL: ''
+cover:
+  image: "/images/from-ai-assisted-engineering-to-agentic-chaos-and-the-system-i-built-to-fix-it/cover.png"
+  alt: "Cover: From AI-Assisted Engineering to Agentic Chaos, and the System I Built to Fix It"
+  relative: false
 ---
 
 I have spent most of my career on infrastructure, DevOps and platform engineering. Automation scripts, Terraform, Kubernetes manifests, Helm charts, CI/CD pipelines and config files are my daily work. As GitOps spread, I started treating infrastructure and configuration as code, and everything moved into Git: versioned, reviewable, reproducible.

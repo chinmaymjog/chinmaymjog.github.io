@@ -12,6 +12,10 @@ tags:
 - kubernetes
 - terraform
 canonicalURL: ''
+cover:
+  image: "/images/consolidating-5-repos-into-2-and-finding-a-real-secret-leak-along-the-way/cover.png"
+  alt: "Cover: Consolidating 5 Repos Into 2 (And Finding a Real Secret Leak Along the Way)"
+  relative: false
 ---
 
 My WordPress-on-AKS platform started life as five small repos: one for

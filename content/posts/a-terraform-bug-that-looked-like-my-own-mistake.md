@@ -11,6 +11,10 @@ tags:
 - acr
 - infrastructure-as-code
 canonicalURL: ''
+cover:
+  image: "/images/a-terraform-bug-that-looked-like-my-own-mistake/cover.png"
+  alt: "Cover: A Terraform Bug That Looked Like My Own Mistake"
+  relative: false
 ---
 
 Some Terraform errors point straight at the problem. This one pointed at me. I asked for a loop over a list variable and got back `There is no variable named "var"`, which reads exactly like a scoping typo I'd made somewhere. I hadn't. The cause was in the provider's schema, and the error message gave no hint of it.

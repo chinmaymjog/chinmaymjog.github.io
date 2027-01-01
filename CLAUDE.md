@@ -6,7 +6,7 @@ Personal technical blog (Kubernetes, Terraform, Azure, platform engineering). Hu
 - **Merging to `main` publishes the site.** Keep changes small and reviewable.
 - Never create, publish or substantially rewrite blog posts unless the issue explicitly asks. New posts must start with `draft: true`. Don't change the author's voice or technical claims in existing posts; for corrections, make the minimal fix and say what changed.
 - Don't edit `themes/PaperMod` (submodule); override with files in `layouts/`, `assets/` or `i18n/` instead.
-- Don't change `.github/workflows/` unless the issue asks for it. If `HUGO_VERSION` is bumped, update `HUGO_SHA256` in both `deploy.yml` and `claude-agent.yml` from the release's checksums file.
+- Don't change `.github/workflows/` unless the issue asks for it. If `HUGO_VERSION` is bumped, update `HUGO_SHA256` in `deploy.yml` from the release's checksums file.
 - Never commit secrets, analytics tokens or private data. Don't add third-party scripts or trackers without an explicit request.
 
 ## Working on issues

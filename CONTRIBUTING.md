@@ -18,12 +18,6 @@ AI tools are welcome, with these rules:
 - Low-effort, bulk or off-topic AI-generated PRs and issues may be closed
   without review.
 
-## Maintainer automation
-
-The Claude agent GitHub workflow is restricted to the repository owner. Agent
-pull requests get the same review as any other and are never auto-merged;
-merging deploys the site.
-
 ## Security issues
 
 See [SECURITY.md](SECURITY.md); do not file them as public issues.
